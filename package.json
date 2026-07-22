@@ -1,0 +1,39 @@
+{
+  "name": "@nijinn/design-tokens",
+  "version": "0.1.0",
+  "description": "Public design tokens for Nijinn",
+  "keywords": [
+    "nijinn",
+    "design-tokens",
+    "css-variables",
+    "design-system"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nijinn-io/nijinn-design-tokens.git"
+  },
+  "homepage": "https://github.com/nijinn-io/nijinn-design-tokens",
+  "bugs": {
+    "url": "https://github.com/nijinn-io/nijinn-design-tokens/issues"
+  },
+  "license": "MIT",
+  "author": "nijinn",
+  "type": "module",
+  "style": "dist/index.css",
+  "exports": {
+    ".": "./dist/index.css",
+    "./css": "./dist/index.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

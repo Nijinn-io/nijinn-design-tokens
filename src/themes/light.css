@@ -1,0 +1,12 @@
+/* Light theme design tokens */
+:root,
+[data-theme="light"] {
+    --nij-color-bg: #ffffff;
+    --nij-color-surface: #f7f8fa;
+    --nij-color-surface-2: #eef1f5;
+    --nij-color-text: #101828;
+    --nij-color-text-muted: #667085;
+    --nij-color-border: #d0d5dd;
+    --nij-color-primary: #2563eb;
+    --nij-color-primary-hover: #1d4ed8;
+}
