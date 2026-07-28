@@ -21,4 +21,30 @@
     --nij-duration-fast: 150ms;
     --nij-duration-base: 250ms;
     --nij-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+    --nij-green-50: #e6f9f0;
+    --nij-green-100: #a7f3d0;
+    --nij-green-200: #6ee7b7;
+    --nij-green-300: #34d399;
+    --nij-green-400: #10b981;
+    --nij-green-500: #059669;
+    --nij-green-600: #047857;
+    --nij-green-700: #065f46;
+    --nij-green-800: #064e3b;
+    --nij-green-900: #022c22;
+
+    --nij-logo-electric: #0f0;
+    --nij-logo-light-bg: #0d0;
+    --nij-logo-print: #0a0;
+
+    --nij-brand: #059669;
+    --nij-brand-dark: #047857;
+    --nij-chart-1: #059669;
+    --nij-chart-2: #6366f1;
+    --nij-chart-3: #f59e0b;
+    --nij-chart-4: #ec4899;
+    --nij-chart-5: #8b5cf6;
+    --nij-chart-6: #06b6d4;
+
+    --nij-radius: .625rem;
 }

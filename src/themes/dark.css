@@ -1,11 +1,12 @@
 /* Dark theme design tokens */
 [data-theme="dark"] {
-    --nij-color-bg: #0b1220;
+    --nij-color-bg: #0f1115;
     --nij-color-surface: #121a2b;
     --nij-color-surface-2: #1b2437;
     --nij-color-text: #f8fafc;
     --nij-color-text-muted: #94a3b8;
     --nij-color-border: #334155;
-    --nij-color-primary: #60a5fa;
-    --nij-color-primary-hover: #3b82f6;
+    --nij-color-primary: #e5e5e5;
+    --nij-color-primary-foreground: #171717;
+    --nij-color-primary-hover: #d4d4d4;
 }
