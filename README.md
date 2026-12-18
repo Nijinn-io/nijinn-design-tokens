@@ -2,6 +2,26 @@
 
 Shared design tokens (CSS variables & JSON) for Nijinn web applications (`nijinn.io` and sub-sites) and email/public templates (`news.nijinn.io` / Listmonk).
 
+## Installation (via GitHub)
+
+In your project's `package.json`:
+
+```json
+{
+  "dependencies": {
+    "@nijinn/design-tokens": "github:Nijinn-io/nijinn-design-tokens#v0.2.0"
+  }
+}
+```
+
+Or via CLI:
+
+```bash
+npm install github:Nijinn-io/nijinn-design-tokens#v0.2.0
+```
+
+`npm` automatically runs `prepare` (`npm run build`) on install to generate `dist/`.
+
 ## Usage
 
 ### 1. CSS (Web apps & Listmonk public pages)
