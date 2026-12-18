@@ -1,0 +1,30 @@
+{
+  "id": "weather",
+  "meta": {
+    "name": "Nijinn Weather",
+    "description": "Daily high temperature chances across prediction market venues, each named by its settling station and report, beside forecasts, station records, radar and satellite views.",
+    "siteUrl": "https://nijinn.io/weather/",
+    "logoUrl": "https://news.nijinn.io/uploads/logo_nobaseline_dark.png",
+    "footerText": "© 2026 Predictive Labs Pte. Ltd."
+  },
+  "tokens": {
+    "brand": "#059669",
+    "brand-dark": "#10B981",
+    "brand-light": "#10B981",
+    "color": {
+      "accent": "#059669",
+      "accent-hover": "#10B981",
+      "accent-foreground": "#0B0D10",
+      "secondary-accent": "#00FF00",
+      "bg": "#0A1118",
+      "surface": "#101A23",
+      "text": "#E8EEF3",
+      "text-muted": "#93A4B3",
+      "border": "#22323F"
+    },
+    "font": {
+      "sans": "'Barlow', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "mono": "'JetBrains Mono', ui-monospace, monospace"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "color": {
+    "bg": "#ffffff",
+    "surface": "#f7f8fa",
+    "surface-2": "#eef1f5",
+    "text": "#101828",
+    "text-muted": "#6b7280",
+    "border": "#d0d5dd",
+    "primary": "#d4d4d4",
+    "primary-foreground": "#171717",
+    "primary-hover": "#e5e5e5",
+    "success": "#059669",
+    "success-bg": "#ecfdf5",
+    "success-border": "#a7f3d0",
+    "warning": "#d97706",
+    "warning-bg": "#fffbeb",
+    "warning-border": "#fde68a",
+    "danger": "#dc2626",
+    "danger-bg": "#fef2f2",
+    "danger-border": "#fecaca",
+    "info": "#0284c7",
+    "info-bg": "#f0f9ff",
+    "info-border": "#bae6fd"
+  }
+}
+

@@ -1,0 +1,31 @@
+{
+  "id": "uspresidential2028",
+  "meta": {
+    "name": "US Presidential 2028",
+    "description": "2028 presidential election odds: the presidency, both nominations, the primaries and the Electoral College, from prediction venues in one TruthIndex™.",
+    "siteUrl": "https://nijinn.io/uspresidential2028/",
+    "logoUrl": "https://nijinn.io/uspresidential2028/assets/img/wordmark-light-compact.png",
+    "footerText": "© 2026 Predictive Labs Pte. Ltd."
+  },
+  "tokens": {
+    "brand": "#059669",
+    "brand-dark": "#047857",
+    "brand-light": "#E6F9F0",
+    "color": {
+      "accent": "#059669",
+      "accent-hover": "#10B981",
+      "accent-foreground": "#0B0D10",
+      "secondary-accent": "#0B1F3A",
+      "bg": "#FFFFFF",
+      "surface": "#FAFAFA",
+      "text": "#1A1A1A",
+      "text-muted": "#6B7280",
+      "border": "#E5E7EB"
+    },
+    "font": {
+      "sans": "'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif",
+      "mono": "'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace"
+    }
+  }
+}
+

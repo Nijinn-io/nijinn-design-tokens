@@ -1,0 +1,31 @@
+{
+  "id": "superbowl-lxi",
+  "meta": {
+    "name": "Nijinn Super Bowl LXI",
+    "description": "Super Bowl LXI odds from four prediction markets, one TruthIndex per team.",
+    "siteUrl": "https://nijinn.io/superbowl-lxi/",
+    "logoUrl": "https://news.nijinn.io/uploads/logo_nobaseline_dark.png",
+    "footerText": "© 2026 Predictive Labs Pte. Ltd."
+  },
+  "tokens": {
+    "brand": "#00FF00",
+    "brand-dark": null,
+    "brand-light": null,
+    "color": {
+      "accent": "#FF7A3D",
+      "accent-hover": null,
+      "accent-foreground": "#060A18",
+      "secondary-accent": "#FBF46D",
+      "bg": "#060A18",
+      "surface": "#111C3D",
+      "text": "#F5F3FB",
+      "text-muted": "#BCC2E0",
+      "border": "#283662"
+    },
+    "font": {
+      "sans": "'Inter', system-ui, -apple-system, 'Helvetica Neue', sans-serif",
+      "mono": "'JetBrains Mono', ui-monospace, 'SF Mono', monospace"
+    }
+  }
+}
+

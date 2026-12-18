@@ -1,0 +1,30 @@
+{
+  "id": "frenchpresidential2027",
+  "meta": {
+    "name": "French presidential 2027",
+    "description": "Nijinn French Presidential 2027 tracker: static pages at nijinn.io/frenchpresidential2027/ and /fr/, built from Kalshi, Polymarket and Polymarket US",
+    "siteUrl": "https://nijinn.io/frenchpresidential2027/",
+    "logoUrl": "https://news.nijinn.io/uploads/logo_nobaseline.png",
+    "footerText": "© 2026 Predictive Labs Pte. Ltd."
+  },
+  "tokens": {
+    "brand": "#059669",
+    "brand-dark": null,
+    "brand-light": null,
+    "color": {
+      "accent": "#1A1A1A",
+      "accent-hover": "#000000",
+      "accent-foreground": "#FFFFFF",
+      "secondary-accent": "#059669",
+      "bg": "#FFFFFF",
+      "surface": "#F7F6F2",
+      "text": "#1A1A1A",
+      "text-muted": "#4B5563",
+      "border": "#E5E7EB"
+    },
+    "font": {
+      "sans": "'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "mono": "'DM Mono', ui-monospace, 'SFMono-Regular', monospace"
+    }
+  }
+}

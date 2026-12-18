@@ -1,0 +1,83 @@
+{
+  "font": {
+    "sans": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "mono": "\"JetBrains Mono\", ui-monospace, monospace"
+  },
+  "text": {
+    "xs": "0.75rem",
+    "sm": "0.875rem",
+    "base": "1rem",
+    "lg": "1.125rem",
+    "xl": "1.25rem",
+    "2xl": "1.5rem"
+  },
+  "leading": {
+    "tight": "1.25",
+    "normal": "1.5",
+    "relaxed": "1.625"
+  },
+  "font-weight": {
+    "normal": "400",
+    "medium": "500",
+    "semibold": "600",
+    "bold": "700"
+  },
+  "space": {
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "6": "1.5rem",
+    "8": "2rem"
+  },
+  "radius": {
+    "sm": "0.25rem",
+    "md": "0.5rem",
+    "lg": "0.75rem",
+    "xl": "1rem"
+  },
+  "shadow": {
+    "sm": "0 1px 2px rgba(0, 0, 0, 0.08)",
+    "md": "0 8px 24px rgba(0, 0, 0, 0.12)"
+  },
+  "duration": {
+    "fast": "150ms",
+    "base": "250ms"
+  },
+  "ease": {
+    "standard": "cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "green": {
+    "50": "#e6f9f0",
+    "100": "#a7f3d0",
+    "200": "#6ee7b7",
+    "300": "#34d399",
+    "400": "#10b981",
+    "500": "#059669",
+    "600": "#047857",
+    "700": "#065f46",
+    "800": "#064e3b",
+    "900": "#022c22"
+  },
+  "logo": {
+    "electric": "#0f0",
+    "light-bg": "#0d0",
+    "print": "#0a0"
+  },
+  "brand": "#059669",
+  "brand-dark": "#047857",
+  "brand-light": "#e6f9f0",
+  "chart": {
+    "1": "#059669",
+    "2": "#6366f1",
+    "3": "#f59e0b",
+    "4": "#ec4899",
+    "5": "#8b5cf6",
+    "6": "#06b6d4"
+  },
+  "radius-base": {
+    "cssName": "--nij-radius",
+    "value": "0.625rem"
+  }
+}
+

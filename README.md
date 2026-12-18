@@ -1,3 +1,42 @@
 # Nijinn Design Tokens
 
-Design tokens for Nijinn projects.
+Shared design tokens (CSS variables & JSON) for Nijinn web applications (`nijinn.io` and sub-sites) and email/public templates (`news.nijinn.io` / Listmonk).
+
+## Usage
+
+### 1. CSS (Web apps & Listmonk public pages)
+
+Import the main stylesheet:
+
+```css
+@import "@nijinn/design-tokens";
+```
+
+Switch themes (`light` / `dark`) and product brands (`nijinn`, `weather`, `frenchpresidential2027`) via HTML attributes:
+
+```html
+<html data-theme="dark" data-brand="weather">
+```
+
+Or import a standalone brand bundle (sets `:root` to that brand):
+
+```css
+@import "@nijinn/design-tokens/brands/weather.css";
+```
+
+### 2. JSON (Email templates, JS/TS, Tailwind)
+
+```js
+import tokens from "@nijinn/design-tokens/json" with { type: "json" };
+import weatherBrand from "@nijinn/design-tokens/brands/weather.json" with { type: "json" };
+```
+
+Each `dist/brands/<brand>.json` contains `meta` (`name`, `siteUrl`, `logoUrl`, `footerText`), `core`, `themes` (`light`/`dark`), `tokens`, and pre-flattened `cssVariables`.
+
+## Build
+
+```bash
+npm run build
+```
+
+Sources live in `src/tokens/` (`core.json`, `themes/*.json`, `brands/*.json`) and compile to `dist/`.

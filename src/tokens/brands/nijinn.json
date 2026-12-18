@@ -1,0 +1,30 @@
+{
+  "id": "nijinn",
+  "meta": {
+    "name": "Nijinn",
+    "description": "Prediction Market Intelligence Platform",
+    "siteUrl": "https://nijinn.io",
+    "logoUrl": "https://news.nijinn.io/uploads/logo_nobaseline.png",
+    "footerText": "© 2026 Nijinn (Predictive Labs Pte. Ltd.)"
+  },
+  "tokens": {
+    "brand": "#047857",
+    "brand-dark": "#065f46",
+    "brand-light": "#e6f9f0",
+    "color": {
+      "accent": "#047857",
+      "accent-hover": "#065f46",
+      "accent-foreground": "#ffffff",
+      "secondary-accent": "#059669",
+      "bg": "#ffffff",
+      "surface": "#fafafa",
+      "text": "#1a1a1a",
+      "text-muted": "#6b7280",
+      "border": "#e5e7eb"
+    },
+    "font": {
+      "sans": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    }
+  }
+}

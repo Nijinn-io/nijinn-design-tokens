@@ -22,7 +22,10 @@
   "style": "dist/index.css",
   "exports": {
     ".": "./dist/index.css",
-    "./css": "./dist/index.css"
+    "./css": "./dist/index.css",
+    "./json": "./dist/tokens.json",
+    "./brands/*.css": "./dist/brands/*.css",
+    "./brands/*.json": "./dist/brands/*.json"
   },
   "files": [
     "dist",
